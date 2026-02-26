@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+
+# IDE files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+*.class
+
+# OS files
+Thumbs.db
+.DS_Store
